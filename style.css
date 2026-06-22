@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Evita que aparezcan barras de scroll */
+    background-color: #000; /* Fondo negro por si la pantalla es muy ancha */
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+/* El lienzo ahora ocupa el 100% de la ventana de tu navegador */
+canvas {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+.ui-flotante {
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    text-shadow: 2px 2px 0px #000;
+    pointer-events: none; /* Permite que los clics traspasen el texto */
+    z-index: 10;
+}
+
+.titulo-juego {
+    color: #FFEA00;
+    font-size: 2.5em;
+    margin: 0;
+    text-shadow: 3px 3px 0px #8B3A3A;
+}
+
+p {
+    margin: 5px 0;
+    font-weight: bold;
+    font-size: 1.1em;
+}
